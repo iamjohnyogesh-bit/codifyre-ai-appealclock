@@ -1,0 +1,2 @@
+# appealclock uses the Python standard library only. No runtime dependencies.
+# Python 3.9 or newer.
