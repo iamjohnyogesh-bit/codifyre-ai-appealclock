@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appealclock"
+version = "1.0.0"
+description = "Payer appeal deadline clock: denial dates in, appeal deadlines, days left and what is already late out. Codifyre AI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["revenue-cycle-management", "denials", "appeals", "healthcare", "deadlines"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+appealclock = "appealclock.cli:main"
+
+[tool.setuptools]
+packages = ["appealclock"]
